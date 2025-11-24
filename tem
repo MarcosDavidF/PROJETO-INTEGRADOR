@@ -1,0 +1,25 @@
+notas = []
+print("Digite uma nota: (ou -1 para sair)")
+while True:
+    nota = float(input("Nota: "))
+    if nota == -1:
+        break
+    if nota >= 0 and nota <= 10:
+        notas.append(nota)
+    else:
+        print("Nota inválida. tente novamente.")
+soma = 0
+for n in notas:
+    soma += n
+if len(notas) > 0:
+    media = soma / len(notas)
+else:
+    media = 0
+if media >= 7:
+    situacao = "aprovado"
+else:
+    situacao = "reprovado"
+print("\n --- O RELATORIO FINAL ---")
+print("Notas inseridas:", notas)
+print("Média:", round(media, 2))
+print("Situação:", situacao)
